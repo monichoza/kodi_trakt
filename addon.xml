@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.traktlists" name="Trakt Lists" version="1.0.0" provider-name="OpenHands">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.trakt" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="plugin.py">
+        <provides>video</provides>
+    </extension>
+    <language>en</language>
+    <platform>all</platform>
+    <summary>Display Trakt.tv trending, recommended and popular lists</summary>
+    <description>Shows trending movies, recommended movies, popular movies, trending shows, recommended shows, and popular shows from Trakt.tv using the script.trakt plugin.</description>
+    <license>MIT</license>
+    <forum></forum>
+    <website></website>
+    <source></source>
+    <root>plugin.video.traktlists</root>
+</addon>

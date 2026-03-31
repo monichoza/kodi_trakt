@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<languagestrings>
+    <string id="30000">Trending Movies</string>
+    <string id="30001">Recommended Movies</string>
+    <string id="30002">Popular Movies</string>
+    <string id="30003">Trending Shows</string>
+    <string id="30004">Recommended Shows</string>
+    <string id="30005">Popular Shows</string>
+    <string id="30006">Trakt Lists</string>
+    <string id="30007">Error loading list</string>
+    <string id="30008">No items found</string>
+</languagestrings>
